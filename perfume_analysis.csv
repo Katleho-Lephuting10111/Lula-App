@@ -1,0 +1,7 @@
+brand,title,price,available,sold,type,state
+Brand A,Perfume 1,25.99,10,5,EDP,California
+Brand B,Perfume 2,45.5,8,12,EDT,New York
+Brand A,Perfume 3,32.99,15,3,EDP,Texas
+Brand C,Perfume 4,89.99,5,8,Parfum,Florida
+Brand B,Perfume 5,22.5,20,2,EDT,California
+Brand D,Perfume 6,120.0,3,1,Parfum,International
